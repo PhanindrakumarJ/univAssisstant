@@ -1,3 +1,11 @@
+# Technology - Responsibility
+1. FastAPI - Defines APIs and handles application logic
+2. Uvicorn - Runs the FastAPI application as a web server
+3. SQLAlchemy - Handles ORM/database operations
+4. Psycopg - Communicates with PostgreSQL
+
+# Steps
+
 1. CLI to Install Dependencies:
 
    python -m pip install -r requirements.txt
