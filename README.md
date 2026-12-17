@@ -131,3 +131,19 @@
       8	ChatMessage	Individual conversation messages
       9	AuditLog	Record important system activities
       10	AdminUser	Admin access management (later)
+
+# Estimated timeline
+   Based on our working schedule of approximately 2 hours on weekdays and 4–6 hours on Saturdays:
+
+   # Module                              Estimated duration
+1. Database Engineering	                   4–5 days
+2. Backend API Architecture                5–6 days
+3. Authentication	                         5–7 days
+4. LLM Integration	                      4–5 days
+5. RAG	                                  7–9 days
+6. Resume Intelligence	                   4–5 days
+7. AI Orchestration / CQRS	                6–8 days
+8. Frontend	                               6–8 days
+9. Testing and Security	                   7–10 days
+10. Deployment	Included in final phase
+Estimated remaining duration               9–12 weeks
