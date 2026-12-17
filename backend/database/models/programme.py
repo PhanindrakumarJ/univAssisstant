@@ -7,5 +7,5 @@ class Programme(Base):
     __tablename__ = "programmes"
     id: Mapped[int] = mapped_column(primary_key=True)
     programme_name: Mapped[str] = mapped_column(String(50))
-    description: Mapped[Text] = mapped_column(Text(150))
+    description: Mapped[str] = mapped_column(Text)
     degree_level: Mapped[str] = mapped_column(String(50))
