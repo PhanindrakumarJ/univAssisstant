@@ -19,7 +19,6 @@ Alembic is used to track and apply schema changes through migrations.
 
 ## 3. Project Structure
 
-```text
 backend/
 └── database/
     ├── models/
@@ -37,20 +36,15 @@ alembic/
 ├── versions/
 └── env.py
 
-alembic.ini
-```
 
 ## 4. SQLAlchemy Base
 
 All Code-First models inherit from a common declarative Base.
-
-```python
 from sqlalchemy.orm import DeclarativeBase
 
 
 class Base(DeclarativeBase):
     pass
-```
 
 `Base.metadata` maintains the table definitions registered by the imported SQLAlchemy models.
 
@@ -75,23 +69,20 @@ All six models are registered through:
 
 Install Alembic:
 
-```powershell
 pip install alembic
-```
 
 Initialize Alembic from the project root:
 
-```powershell
+
 alembic init alembic
-```
 
 Configure `alembic/env.py` to import `Base`, the application models, and database settings.
 
 Set the target metadata:
 
-```python
+
 target_metadata = Base.metadata
-```
+
 
 The database URL is loaded dynamically from the application's environment settings.
 
@@ -99,9 +90,9 @@ The database URL is loaded dynamically from the application's environment settin
 
 ### Generate a migration
 
-```powershell
+
 alembic revision --autogenerate -m "Create initial application tables"
-```
+
 
 Alembic compares SQLAlchemy model metadata with the existing database schema and generates a migration script.
 
@@ -109,29 +100,29 @@ Alembic compares SQLAlchemy model metadata with the existing database schema and
 
 Generated migration files are available under:
 
-```text
+
 alembic/versions/
-```
+
 
 Review the generated `upgrade()` and `downgrade()` operations before applying them.
 
 ### Apply the migration
 
-```powershell
+
 alembic upgrade head
-```
+
 
 ### Verify the current revision
 
-```powershell
+
 alembic current
-```
+
 
 ### View migration history
 
-```powershell
+
 alembic history
-```
+
 
 ## 8. Future Schema Changes
 
@@ -163,6 +154,6 @@ For every new Code-First model or schema modification:
 - [x] Initial migration applied successfully.
 - [x] Database tables verified in PostgreSQL.
 
-**Migration revision:** `74c7a3bc7b61`
+**Migration revision:** `74XXXX...`
 
 **Current migration status:** `head`
