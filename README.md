@@ -121,7 +121,7 @@
       #	Table                           Purpose
       1	UniversityDocuments	   University brochures, guidelines, regulations
       2	DocumentChunks	         Extracted and segmented document content
-      3	DocumentEmbeddings	   Vector embeddings for semantic retrieval
+   #  3	DocumentEmbeddings	   Vector embeddings for semantic retrieval
       Total: 3 initial tables.
    - We create these directly in PostgreSQL and generate or reflect their Python models afterward.
 
