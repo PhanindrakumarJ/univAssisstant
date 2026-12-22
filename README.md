@@ -106,31 +106,33 @@
 # DB SCHEMA
 1. Code-First — Admissions and application management
    - SQLAlchemy + Alembic
-      #	Model & Purpose
-      1	Programme	Master's programmes offered
-      2	EligibilityRule	Eligibility conditions for programmes
-      3	Registration	Applicant's registration
-      4	RegistrationDocument	Documents submitted with registration
-      # Authentication and security
-         #	Model & Purpose
-         5	RefreshSession	Refresh-token/session management
-         6	UniversitySetting	Configurable university settings
+      #	Model                           Purpose
+      1	Programme	            Master's programmes offered
+      2	EligibilityRule	      Eligibility conditions for programmes
+      3	Registration	         Applicant's registration
+      4	RegistrationDocument	   Documents submitted with registration
+    # Authentication and security
+      5	RefreshSession	         Refresh-token/session management
+      6	UniversitySetting	      Configurable university settings
       Total: 6 models.
+
 2. Database-First — University Knowledge Base
    - PostgreSQL + SQLAlchemy reflection / sqlacodegen
-      #	Table & Purpose
-      1	UniversityDocuments	University brochures, guidelines, regulations
-      2	DocumentChunks	Extracted and segmented document content
-      3	DocumentEmbeddings	Vector embeddings for semantic retrieval
+      #	Table                           Purpose
+      1	UniversityDocuments	   University brochures, guidelines, regulations
+      2	DocumentChunks	         Extracted and segmented document content
+   #  3	DocumentEmbeddings	   Vector embeddings for semantic retrieval
       Total: 3 initial tables.
-   We create these directly in PostgreSQL and generate or reflect their Python models afterward.
+   - We create these directly in PostgreSQL and generate or reflect their Python models afterward.
+
 3. Code-First — AI conversations and auditing
    - These are additional proposed models, not yet implemented.
-      #	Model	Purpose
-      7	ChatSession	Conversation sessions
-      8	ChatMessage	Individual conversation messages
-      9	AuditLog	Record important system activities
-      10	AdminUser	Admin access management (later)
+      #	Model	                          Purpose
+      7	ChatSession	            Conversation sessions
+      8	ChatMessage	            Individual conversation messages
+      9	AuditLog	               Record important system activities
+      10	AdminUser	            Admin access management (later)
+
 
 # Estimated timeline
    Based on our working schedule of approximately 2 hours on weekdays and 4–6 hours on Saturdays:
