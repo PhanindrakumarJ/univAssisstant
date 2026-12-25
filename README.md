@@ -3,7 +3,7 @@
 2. Uvicorn - Runs the FastAPI application as a web server
 3. SQLAlchemy - Handles ORM/database operations
 4. Psycopg - Communicates with PostgreSQL
-
+ 
 # Steps
 
 1. CLI to Install Dependencies:
@@ -148,4 +148,8 @@
 8. Frontend	                               6–8 days
 9. Testing and Security	                   7–10 days
 10. Deployment	Included in final phase
-Estimated remaining duration               9–12 weeks
+Estimated remaining duration               9–12 weeks +
+
+
+11. Additional, which already included:
+            Total database engineering 	 8–11 days
