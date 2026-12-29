@@ -4,13 +4,18 @@ from sqlalchemy import text
 from sqlalchemy.orm import Session
 
 from backend.database.connection import get_db
-
+from backend.api.v1.routers import programme
 
 
 app = FastAPI(
     title="univAssisstant API",
     description="University Master's Admission Assistant",
     version="1.0.0"
+)
+
+app.include_router(
+    programme.router,
+    prefix="/api/v1"
 )
 
 @app.get("/")
