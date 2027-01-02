@@ -9,10 +9,10 @@ router = APIRouter(
 @router.get("/")
 def get_programmes():
     return{
-        "message":"Programme endpoint working"
+        "message":" Programme endpoint working"
     }
 
-# Below is an example without prefix needed
+# Below is an example without prefix needed in the router(APIRouter)
 # @router.get("/programmes")
 # def get_programmes():
 #     return {"message":"Programme endpoint working"}
